@@ -1,15 +1,17 @@
 # Language Learning Hub (Chinese & English)
 
-Kho ghi chú, lộ trình và theo dõi tiến độ tự học **Tiếng Trung (Giáo trình Hán Ngữ 6 quyển + HSK 1)** và **Tiếng Anh (IT / Networking)**.
+Trang web cá nhân quản lý tiến độ tự học **Tiếng Trung (Giáo trình Hán Ngữ Quyển 1 + HSK 1)** và **Tiếng Anh (IT / Networking)**.
+
+🌐 **Web UI (GitHub Pages):** https://trannhat07-cyber.github.io/nhatt07_Language/
 
 ---
 
-## Tiến Độ Tổng Quan
-
-| Ngôn ngữ | Giáo trình / Trọng tâm | Mục tiêu hiện tại | Trạng thái |
-| :--- | :--- | :--- | :--- |
-| **Tiếng Trung** (`Chinese/`) | Giáo trình Hán Ngữ Quyển 1 + HSK 1 | Hoàn thành 15 bài Quyển 1 (8 tuần) | `0 / 15 bài` |
-| **Tiếng Anh** (`English/`) | IT / Networking Reading & B1–B2 | Đọc hiểu tài liệu Linux/Net Eng + từ vựng | `Đang học` |
+## Tính Năng Chính
+- **Tổng quan & Lịch 7/7 ngày:** Tự động nổi bật lịch học hôm nay (đồng bộ Google Calendar) và tiến độ hoàn thành 15 bài Hán Ngữ Quyển 1.
+- **Checklist 15 bài + Ghi chú:** Tích từng mục (*Video*, *Từ vựng & Viết*, *Bài tập & Nghe*) và lưu ghi chú riêng từng bài ngay trên trình duyệt.
+- **Flashcard & Nghe phát âm (`zh-CN`):** Lật thẻ từ vựng Hán Ngữ, bấm nghe phát âm chuẩn và tự thêm thẻ mới cho ca ôn 35 phút mỗi tối.
+- **Sổ từ Tiếng Anh IT / Networking:** Lưu & tìm nhanh thuật ngữ từ *Learning Modern Linux* và tài liệu mạng.
+- **Đồng hồ học (35p / 25p / 15p)** + **Chế độ Sáng / Tối** + **Xuất / Nhập JSON sao lưu**.
 
 ---
 
@@ -17,6 +19,9 @@ Kho ghi chú, lộ trình và theo dõi tiến độ tự học **Tiếng Trung 
 
 ```text
 Language/
+├── index.html                         # Giao diện chính Web UI
+├── styles.css                         # Giao diện responsive + Dark Mode
+├── app.js                             # Logic checklist, flashcard, audio, timer & localStorage
 ├── README.md
 ├── Chinese/
 │   ├── 00_Lo_Trinh_Han_Ngu_Q1.md      # Lộ trình 8 tuần + checklist 15 bài + link Drive
@@ -26,12 +31,3 @@ Language/
 ```
 
 *(Các file nặng như `.pdf`, `.mp3`, `.mp4` được loại trừ trong `.gitignore` và lưu trên Google Drive `H:\My Drive\Language\`.)*
-
----
-
-## Lịch Học Hàng Tuần (Đồng Bộ Google Calendar)
-
-- **Thứ 3 & Thứ 7 (`15:25–17:55`):** Học bài mới Tiếng Trung (Giáo trình Hán Ngữ Quyển 1 — 2 bài/tuần).
-- **Thứ 2, 4, 6 (`19:00–19:35`) & Thứ 5 (`19:15–19:50`):** Ôn nhẹ 35 phút (nghe/đọc Pinyin, flashcard, tập viết 5–10 chữ Hán).
-- **Thứ 5 (`15:25–17:55`):** Tiếng Anh (Nghe–nói, đọc tài liệu IT/Networking).
-- **Chủ nhật (`14:00–15:15`):** Tổng ôn Tiếng Trung cả tuần.
