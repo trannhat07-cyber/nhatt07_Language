@@ -1,0 +1,15 @@
+# Heavy study media (kept on Google Drive instead of Git)
+*.pdf
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.zip
+*.rar
+*.7z
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

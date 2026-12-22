@@ -1,0 +1,26 @@
+# Bài XX: [Tên bài]
+
+- **Ngày học:** YYYY-MM-DD
+- **Nguồn:** Giáo trình Hán Ngữ Quyển 1 — Bài XX
+
+---
+
+## 1. Từ mới (生词)
+
+| Chữ Hán | Pinyin | Nghĩa tiếng Việt | Ghi chú / Bộ thủ |
+| :--- | :--- | :--- | :--- |
+| 你好 | nǐ hǎo | Xin chào | Biến điệu thanh 3 + thanh 3 → ní hǎo |
+
+## 2. Ngữ pháp trọng tâm (语法)
+- **Mẫu câu 1:** ...
+  - *Ví dụ:* ...
+
+## 3. Tự đặt 5 câu ngắn
+1. ...
+2. ...
+3. ...
+4. ...
+5. ...
+
+## 4. Chữ hay quên / cần viết lại
+- ...
